@@ -1,4 +1,4 @@
-# Requirements Specification
+# Brief
 
 Chatty Cathy is a terminal based chat room. Users can send and receive messages to each other as a group.
 
