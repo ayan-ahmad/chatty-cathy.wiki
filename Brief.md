@@ -4,28 +4,29 @@ Chatty Cathy is a terminal based chat room. Users can send and receive messages 
 
 ## Basic Functionalities
 
+A user should be able to:
 - send messages
-- can connect to arbitrary http endpoint
-- each user can choose a username
-- receive messages from other users with an indication of who its from
-- quit application
+- connect to a server at an arbitrary http endpoint
+- choose their username
+- view messages from other users next to their usernames
+- quit the application
 
 ### Potential Ideas
 
-- suggested endpoints
-- friend list where friends are shown differently from others
-- blocked list where you dont see people messages
-- server side chat logs
-	- potentially to view chat history upon connecting
-- user details storage on server
-- styling on your name
-- moderation
-- direct messages
-- multiple rooms per server
-	- any user can create a room
-	- any user can connect to any room
-- guests / default usernames
-- joining/leaving messages
+- Suggested endpoints
+- Friends list where friends are shown differently from others
+- Blocked list where blocked peoples messages don't show
+- Server side chat logs
+	- To view chat history upon connecting
+- User details storage on server
+- Styling on your name
+- Moderation
+- Direct messages
+- Multiple rooms per server
+	- Any user can create a room
+	- Any user can connect to any room
+- Guests/default usernames
+- Joining/leaving messages
 	- Anka joined the server
 	- Anka left the server
-- message of the day
+- Message of the day
