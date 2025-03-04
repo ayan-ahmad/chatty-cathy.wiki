@@ -11,7 +11,7 @@ Although each role is primarily responsible for some things, every team member i
 
 ### Scrum Master
 
-Assignee: L (full names not used pending permission as this is a public document)
+Assignee: Lewis
 
 Responsibilities:
 - Creating quality tickets
@@ -19,7 +19,7 @@ Responsibilities:
 
 ### Product Owner
 
-Assignee: An
+Assignee: An (full name not used pending permission)
 
 Responsibilities:
 - Being an expert in chat rooms
