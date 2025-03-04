@@ -1,6 +1,6 @@
 # Requirements Specification
 
-Basic idea is a terminal based chat room where people send messages that show next to their name. Initially client side message tracking/storing. each person should be able to send and recieve messages
+Chatty Cathy is a terminal based chat room. Users can send and receive messages to each other as a group.
 
 ## Basic Functionalities
 
