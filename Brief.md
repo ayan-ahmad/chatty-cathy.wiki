@@ -31,3 +31,4 @@ A user should be able to:
 	- Anka left the server
 - Message of the day
 - User Reputations, (/+rep or /-rep)
+- Command to display user info (/info @[user name])
