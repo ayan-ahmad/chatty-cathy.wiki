@@ -25,7 +25,7 @@ A commit should be:
 - small
 - include an issue number
 
-# Tickets
+## Tickets
 
 We use GitHub's issue tracker. Each issue should include:
 - a description of an achievable piece of work
