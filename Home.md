@@ -1,1 +1,13 @@
-Welcome to the chatty-cathy wiki!
+
+# Home
+
+Chatty Cathy is a command line based chat room.
+
+**Language:** Java
+**Version control:** Git via GitHub
+**Linting:** Eslint with all defaults
+**Issue Tracking:** Scrum board via GitHub
+**Documentation:**
+- wiki via GitHub
+- extensive Javadoc
+**General Communication:** Microsoft Teams group chat
