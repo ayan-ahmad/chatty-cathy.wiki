@@ -30,3 +30,4 @@ A user should be able to:
 	- Anka joined the server
 	- Anka left the server
 - Message of the day
+- User Reputations, (/+rep or /-rep)
