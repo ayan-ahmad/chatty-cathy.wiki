@@ -1,5 +1,7 @@
 # User Stories
 
+These user stories were based on the project brief: [Brief](https://github.com/ayan-ahmad/chatty-cathy/wiki/Brief)
+
 - ## John Doe
     - As a User, I want to be able to have conversations with my friends on line with a link that they sent me, then log off once im done.
     - I also want to be able to identify my friends, and show them who i am.
