@@ -32,3 +32,4 @@ A user should be able to:
 - Message of the day
 - User Reputations, (/+rep or /-rep)
 - Command to display user info (/info @[user name])
+- /help command
