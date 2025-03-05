@@ -67,7 +67,7 @@ A commit should be:
 
 We use GitHub's issue tracker. Each issue should include:
 - a description of an achievable piece of work
-- an estimated time frame in story points
+- an estimated time frame
 - someone assigned
 - any subtasks clearly linked
 - an up-to-date status
