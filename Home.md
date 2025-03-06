@@ -7,7 +7,7 @@ Chatty Cathy is a command line based chat room.
 
 **Version control:** Git via GitHub
 
-**Linting:** Eslint with all defaults
+**Linting:** Sonarqube with all defaults
 
 **Issue Tracking:** Scrum board via GitHub
 
