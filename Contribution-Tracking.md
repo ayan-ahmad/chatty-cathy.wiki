@@ -11,8 +11,8 @@ Each artefact should have one of three states:
 ---
 
 - Ayan
-  - ☹️ Code Contribution
-  - ☹️ Code Review
+  - 😐 Code Contribution
+  - 😐 Code Review
   - ☹️ Documentation
 - Elle
   - ☹️ Code Contribution
