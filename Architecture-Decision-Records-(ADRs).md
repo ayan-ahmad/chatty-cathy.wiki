@@ -1,0 +1,1 @@
+A folder to contain all ADR's or similar documentation.
