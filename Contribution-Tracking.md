@@ -4,7 +4,7 @@ This page tracks the marked contributions of each team member.
 
 Each artefact should have one of three states:
 - ☹️ no artefact yet
-- 😐 atleast one artefact, but not happy with it
+- 😐 at least one artefact, but not happy with it
 - 😀 happy with artefact
 
 - Ayan
@@ -16,7 +16,7 @@ Each artefact should have one of three states:
   - ☹️ Code Review
   - ☹️ Documentation
 - Lewis
-  - ☹️ Code Contribution
+  - 😐 Code Contribution
   - ☹️ Code Review
   - ☹️ Documentation
 - Andrew
