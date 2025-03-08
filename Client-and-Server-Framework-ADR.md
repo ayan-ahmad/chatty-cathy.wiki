@@ -29,11 +29,24 @@ Is relatively simple to use without relying on large amounts of technical knowle
 ### Standard Java with java.net
 
 #### Pros
+- Lightweight: no requirements for external frameworks or dependencies. Everything needed is built in with standard Java
+- Control: there is complete control over the communication, threading and data format
+- Simple at small scale: since it just makes use of standard java there is no overhead to learn a new framework/library to create the initial setup
+
 #### Cons
+- Complex at large scale: the simplicity at small scale can become complex as the project grows as implementing multiple clients, multiple chat rooms, concurrency and error handling adds difficulty
+- More boilerplate code: the handling of sockets, input and output streams and threading must be done manually
 
 ### Springboot
 
 #### Pros
+- Easier Scalability: Springboot provides additional tools that makes scaling the project with additional functionality much simpler
+- Less boilerplate code: contrary to java.net, Springboot abstracts away from the more low-level networking details reducing the effort and complexity on developers to handle this
+
 #### Cons
+- More overhead: requires a larger runtime footprint when compared with java.net
+- Learning curve: there is an additional learning curve to overcome when implementing Springboot as it brings its own annotations, configurations and unique way of running.
 
 ## Decision Outcome
+
+The decision was made to move forward with the Springboot implementation. As a team we decided this would be the best way forward and that it is the better fit for our project and its requirements. The biggest factor in this was the ability to scale. While java.net may initially be the simpler option our project will go beyond just basic message passing. Due to these further requirements Springboot will be significantly easier to scale and include our additional features. Contributing to this is the fact that in order to implement features with java.net we would have to write more code to handle and adjust a lot of the low-level networking detail manually. This is not only more complicated but would slow down development leading to less features being delivered. Making use of Spingboot's abstraction will make our development process much easier. Additionally, most of our team has prior experience with Springboot which means that the initial learning curve will be much easier to overcome without too much difficulty. The final point to note is that due to the small footprint of our project we are not concerned about the slightly larger runtime footprint of Springboot, this will not be noticeable with our project.
