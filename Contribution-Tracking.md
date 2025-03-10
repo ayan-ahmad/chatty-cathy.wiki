@@ -16,7 +16,7 @@ Each artefact should have one of three states:
   - ☹️ Documentation
 - Elle
   - ☹️ Code Contribution
-  - ☹️ Code Review
+  - 😀 Code Review
   - ☹️ Documentation
 - Lewis
   - 😐 Code Contribution
