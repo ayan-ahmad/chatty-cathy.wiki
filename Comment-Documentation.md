@@ -1,6 +1,4 @@
-# Comment Documentation 
-
-## How to add a command:
+# How to add a command:
 1. Create a class and make it inherit from the `Command` interface.
 
     1. The `Command` interface has the following methods. Ensure your command uses them correctly.
