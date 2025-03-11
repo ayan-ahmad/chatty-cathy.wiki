@@ -25,7 +25,7 @@ Each artefact should have one of three states:
 - Andrew
   - 😐 Code Contribution
   - ☹️ Code Review
-  - 😐 Documentation
+  - 😀 Documentation
 - Bella
   - ☹️ Code Contribution
   - 😐 Code Review
