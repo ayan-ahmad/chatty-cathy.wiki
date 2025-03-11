@@ -9,7 +9,7 @@
 
         * `void execute(List<String> parameter);` - execute the purpose of the command, allowing for parameters to be passed in. E.G. "/userinfo @Andy"
 
-2. Instantiate the `CommandHandler` class.
+2. Instantiate the `CommandHandler` class in the Client.
     1. This class parses the user input, determining if it is a command then executing the command if so. This is done by passing an ArrayList of `Command` objects into the `CommandHandler`.
 
     * What not to do with `CommandHandler`
