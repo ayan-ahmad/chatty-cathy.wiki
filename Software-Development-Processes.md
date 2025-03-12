@@ -11,7 +11,8 @@ Although each role is primarily responsible for some things, every team member i
 
 ### Scrum Master
 
-Assignee: Lewis
+Assignee Sprint 1: Lewis
+Assignee Sprint 2: Andrew
 
 Responsibilities:
 - Creating quality tickets
