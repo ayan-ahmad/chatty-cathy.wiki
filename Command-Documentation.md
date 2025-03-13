@@ -18,7 +18,7 @@
 
         * Do not include duplicate commands in the command list. this will also result in a `IllegalArgumentException`. This is by design as we don't want developers to accidentally include multiple commands with the same name.
 
-        * Do not include the `Help` command in the command list. As this will also result in a `IllegalArgumentException`. This has been done as due to `Help`'s unique property to need to access every other `Command` type. it is instantiated and handled entirely within `CommandHandler`. Therefor including it in the command list would result in duplicate values.
+        * Do not include the `Help` command in the command list. As this will also result in a `IllegalArgumentException`. This has been done as due to `Help`'s unique property to need to access every other `Command` type. it is instantiated and handled entirely within `CommandHandler`. Therefore including it in the command list would result in duplicate values.
 
 3. Use the `CommandHandler`'s `String runCommand(String userInput)` method on the user input, this will automatically parse the command type and parameters, and run your commands `execute` method.
 
