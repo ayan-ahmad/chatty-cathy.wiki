@@ -28,6 +28,6 @@ Each artefact should have one of three states:
   - 😀 Documentation
 - Bella
   - ☹️ Code Contribution
-  - 😐 Code Review
+  - 😀 Code Review
   - 😐 Documentation
 
