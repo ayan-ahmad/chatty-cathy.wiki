@@ -5,6 +5,8 @@ Chatty Cathy is a command line based chat room.
 
 **Language:** Java
 
+**Web Framework:** Spring
+
 **Version control:** Git via GitHub
 
 **Linting:** Sonarqube with all defaults
