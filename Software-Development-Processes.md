@@ -21,7 +21,8 @@ Responsibilities:
 
 ### Product Owner
 
-Assignee: An (full name not used pending permission)
+Assignee Sprint 1 and 2: Andrew
+Assignee Sprint 3: ??
 
 Responsibilities:
 - Being an expert in chat rooms
