@@ -39,9 +39,26 @@ These user stories were based on the project brief: [Brief](https://github.com/a
 
 - ## Wally West
     - as a fast reader, I want to be able to have several different conversations with different people, without needing to constantly disconnect and reconnect to different servers. 
+
 > #### Applies To:
 > - Multiple rooms per server (Any user can create/connect to a room)
 > - Suggested endpoints (/Exit etc)
+
+# --- After Curve Ball User Stories ---
+
+- ## 001
+    - As a user, I want to be able to follow other users and like their posts
+> #### Applies To:
+> - Follow people to see posts
+> - Posts have IDs
+> - Ability to like posts
+> - Store persistent data in database
+
+- ## 002
+    - As a user, I want to be able to log in with a username and password so that my previous preferences can be restored
+> #### Applies To:
+> - Store persistent data in database
+> - Username and password authentication
 
 # Ideas lacking User Stories:
 - Styling on your name
