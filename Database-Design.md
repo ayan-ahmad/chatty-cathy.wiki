@@ -1,3 +1,3 @@
 # Database Design
 
-Entity Relationship Diagram: ![image](https://github.com/user-attachments/assets/0376a26a-8afe-42b5-af7b-c3f76e0b8440)
+Entity Relationship Diagram: ![image](https://github.com/user-attachments/assets/ea7da0cc-3723-449c-a21e-f4cb51bc2bdf)
