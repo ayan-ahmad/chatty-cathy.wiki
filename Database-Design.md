@@ -2,14 +2,14 @@
 
 ## Entity Relationship Diagram
 
-![image](https://github.com/user-attachments/assets/ea7da0cc-3723-449c-a21e-f4cb51bc2bdf)
+![image](https://github.com/user-attachments/assets/bc9ca3be-209e-4956-bc03-856925501fa1)
 
 ## Schema
 
-User(<u>userId</u>, userName)
+Poster(<u>posterId</u>, userName)
 
 Post(<u>postId</u>, content)
 
-Posts(<u>poster</u>\*, <u>postPostId</u>\*)
+Posts(<u>userPosted</u>\*, <u>postPosted</u>\*)
 
 Follows(<u>follower</u>\*, <u>followed</u>\*)
