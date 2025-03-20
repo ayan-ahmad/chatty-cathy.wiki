@@ -23,9 +23,11 @@ Responsibilities:
 
 ### Product Owner
 
-Assignee Sprint 1 and 2: Andrew
+Assignee Sprint 1: Andrew
 
-Assignee Sprint 3: Ayan
+Assignee Sprint 2: Lewis
+
+Assignee Sprint 3: Elle
 
 Responsibilities:
 - Being an expert in chat rooms
