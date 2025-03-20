@@ -15,6 +15,8 @@ Assignee Sprint 1: Lewis
 
 Assignee Sprint 2: Andrew
 
+Assignee Sprint 3: Bella
+
 Responsibilities:
 - Creating quality tickets
 - Guiding the team to more effectively use Scrum
@@ -22,7 +24,8 @@ Responsibilities:
 ### Product Owner
 
 Assignee Sprint 1 and 2: Andrew
-Assignee Sprint 3: ??
+
+Assignee Sprint 3: Ayan
 
 Responsibilities:
 - Being an expert in chat rooms
