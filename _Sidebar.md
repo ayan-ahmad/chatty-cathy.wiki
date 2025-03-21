@@ -7,8 +7,8 @@
   - [Spring Framework Usage](https://github.com/ayan-ahmad/chatty-cathy/wiki/Spring-Framework-Usage)
   - [Chat Logging](https://github.com/ayan-ahmad/chatty-cathy/wiki/Chat-Logging)
 - Our Processes
-  - (Software Development Processes)[https://github.com/ayan-ahmad/chatty-cathy/wiki/Software-Development-Processes]
-  - (Merging Requirements)[https://github.com/ayan-ahmad/chatty-cathy/wiki/Merging-Requirements]
+  - [Software Development Processes](https://github.com/ayan-ahmad/chatty-cathy/wiki/Software-Development-Processes)
+  - [Merging Requirements](https://github.com/ayan-ahmad/chatty-cathy/wiki/Merging-Requirements)
 - [Contribution Tracking](https://github.com/ayan-ahmad/chatty-cathy/wiki/Contribution-Tracking)
 - Retrospectives
   - [Retrospective 11 03 2025](https://github.com/ayan-ahmad/chatty-cathy/wiki/Retrospective-11-03-2025)
