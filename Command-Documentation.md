@@ -32,7 +32,7 @@
 **Notes:** `Help` is unique command type, as due to its functionality it must be able to access the command list passed into `CommandHandler`. so it is handled entirely within `CommandHandler` and therefore should not be included in `CommandHandler`'s command list.
 
 ## Friend:
-**Called with: ** "/friend [username]" e.g. /friend bob
+**Called with:** "/friend [username]" e.g. /friend bob
 
 **Usage:** Adds the passed username to the locally saved friends list e.g. "/friend bob" adds 'bob' to the friends list. Befriended users can then be identified as those with their username highlighted in bold, green text.
 
