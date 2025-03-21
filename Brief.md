@@ -1,5 +1,24 @@
 # Brief
 
+Chatty Cathy is a terminal based social media similar twitter. Users can view posts from people they follow.
+
+## Basic Functionalities
+
+A user should be able to:
+- post posts
+- follow other users
+- see posts from people the follow
+- quit the application
+- choose their username
+
+## Potential Ideas
+
+- like posts
+- moderation
+- all feed
+
+# Archive
+
 Chatty Cathy is a terminal based chat room. Users can send and receive messages to each other as a group.
 
 ## Basic Functionalities
