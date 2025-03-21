@@ -34,7 +34,7 @@
 ## Friend:
 **Called with: ** "/friend [username]" e.g. /friend bob
 
-**Usage:** Adds the passed username to the locally saved friends list e.g. "/friend bob" adds 'bob' to the friends list
+**Usage:** Adds the passed username to the locally saved friends list e.g. "/friend bob" adds 'bob' to the friends list. Befriended users can then be identified as those with their username highlighted in bold, green text.
 
 ## Exit:
 **Called With:** "/exit"
