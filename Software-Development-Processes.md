@@ -5,7 +5,7 @@ These are the software development processes our team uses.
 
 ## Roles
 
-We aim to use the Scrum methodology to achieve the agile principles. To this end we assign some members roles. Each sprint we rotate each of these roles.
+We aim to use the Scrum methodology to achieve the agile principles. To this end we assign some members roles. Each sprint we rotate each of these roles to maintain a horizontal team structure.
 
 Although each role is primarily responsible for some things, every team member is somewhat involved with most responsibilities since we are a small team.
 
@@ -30,7 +30,7 @@ Assignee Sprint 2: Lewis
 Assignee Sprint 3: Elle
 
 Responsibilities:
-- Being an expert in chat rooms
+- Being an expert in our product area (command line social media)
 - Interacting with stakeholders
 - Creating user stories
 
@@ -42,7 +42,7 @@ Responsibilities:
 - Making decisions that shape the product
 - Reviewing the product at Sprint Reviews
 
-## Ceremonies
+## Our Ceremonies
 
 - Sprint Planning
 - Stand-up
@@ -51,7 +51,7 @@ Responsibilities:
 
 ## Branching Strategy
 
-We use the GitHub Flow branching strategy. I have linked GitHub's documentation on this but I will also provide a brief description here.
+We use the GitHub Flow branching strategy. I recommend reading GitHub's documentation on this but I will also provide a brief description here. [Githubs Documentation on Github Flow](https://docs.github.com/en/get-started/using-github/github-flow)
 
 The main branch should always have production ready code. All development work should be done in feature branches.
 
