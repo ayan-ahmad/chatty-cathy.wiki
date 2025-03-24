@@ -6,6 +6,7 @@
   - [Database Design](https://github.com/ayan-ahmad/chatty-cathy/wiki/Database-Design)
   - [Spring Framework Usage](https://github.com/ayan-ahmad/chatty-cathy/wiki/Spring-Framework-Usage)
   - [Chat Logging](https://github.com/ayan-ahmad/chatty-cathy/wiki/Chat-Logging)
+  - [Command Documentation](https://github.com/ayan-ahmad/chatty-cathy/wiki/Command-Documentation)
 - Our Processes
   - [Software Development Processes](https://github.com/ayan-ahmad/chatty-cathy/wiki/Software-Development-Processes)
   - [Merging Requirements](https://github.com/ayan-ahmad/chatty-cathy/wiki/Merging-Requirements)
