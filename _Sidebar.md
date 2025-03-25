@@ -14,6 +14,7 @@
 - Retrospectives
   - [Retrospective 11 03 2025](https://github.com/ayan-ahmad/chatty-cathy/wiki/Retrospective-11-03-2025)
   - [Retrospective 19 03 2025](https://github.com/ayan-ahmad/chatty-cathy/wiki/Retrospective-19-03-2025)
+  - [Retrospective-25-03-2025](https://github.com/ayan-ahmad/chatty-cathy/wiki/Retrospective-25-03-2025)
 - Architecture Decision Records (ADR)
   - [Client and Server Framework ADR](https://github.com/ayan-ahmad/chatty-cathy/wiki/Client-and-Server-Framework-ADR)
   - [Following List Storage ADR](https://github.com/ayan-ahmad/chatty-cathy/wiki/Following-List-Storage-ADR)
